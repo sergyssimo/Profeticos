@@ -1,0 +1,85 @@
+\documentclass[fontsize=14pt,toc=chapterentrywithdots,DIV=10]{scrbook}
+\raggedbottom
+\usepackage[brazil]{babel}
+%\usepackage{anyfontsize}
+%\usepackage[T1]{fontenc}
+
+% \usepackage{titletoc}
+% \contentsmargin{0pt}
+% \titlecontents{chapter}[7.1pt]% <------------------------- change here
+% {\addvspace{2.7ex}\fontsize{14}{14}\selectfont}%
+% {\contentslabel[\thecontentslabel]{7.1pt}\hspace{1pc}}% <- and here
+% {}%
+% {\nolinebreak\hfill\thecontentspage}
+
+\usepackage{adforn}
+\usepackage{tikz}% loads also graphicx,xcolor, etc.
+\usepackage{scrlayer-scrpage}
+\clearpairofpagestyles
+\automark[chapter]{chapter}
+\ihead{\footnotesize\headmark}
+\ohead{\footnotesize\pagemark}
+\setkomafont{disposition}{\normalcolor\bfseries}
+\renewcommand*{\chapterformat}{{%
+  \Huge\thechapter\enskip
+  \textcolor{gray!50}{\rule[-\dp\strutbox]{4pt}{\baselineskip}}\enskip
+}}
+
+\RedeclareSectionCommands[
+  beforeskip=-1.5\baselineskip,
+  afterskip=.23\baselineskip
+]{section,subsection,subsubsection}
+
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+%\addtokomafont{chapter}{\LARGE}
+\addtokomafont{section}{\large}
+\usepackage{lmodern}
+
+
+\begin{document}
+\begin{titlepage}
+        \centering
+        %\includegraphics[width=6cm]{}\par
+        \vspace{4\baselineskip}
+        {\Huge \textbf{Livros Proféticos}\\ \par}
+        \vspace{2\baselineskip}
+        {\Large Sem Versículos \\ \par}
+        \vspace{4\baselineskip}
+        {\large\textsc{Edição\\[.5em]Sérgio C. Baena}}
+        \vfill
+        Coleção: Bíblia sem Versículos\\2024
+       \vfill
+        {\em Baena Books}
+         % \begin{figure}[h]
+         %    \centering
+         %    \includegraphics[width=0.1\linewidth]{capa_diario.jpg}
+         %    \end{figure}
+\end{titlepage}
+
+
+\tableofcontents
+
+\input{isaias}
+\input{jeremias}
+\input{lamentacoes}
+\input{ezequiel}
+\input{daniel}
+\input{oseias}
+\input{joel}
+\input{amos}
+\input{obadias}
+\input{jonas}
+\input{miqueias}
+\input{naum}
+\input{habacuque}
+\input{sofonias}
+\input{ageu}
+\input{zacarias}
+\input{malaquias}
+\input{apocalipse}
+
+
+\end{document} 
+
