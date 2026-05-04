@@ -1,6 +1,8 @@
 \documentclass[fontsize=14pt,toc=chapterentrywithdots,DIV=10]{scrbook}
 \raggedbottom
 \usepackage[brazil]{babel}
+\includeonly{lamentacoes,ezequiel}
+\KOMAoptions{open=any}
 %\usepackage{anyfontsize}
 %\usepackage[T1]{fontenc}
 
@@ -49,7 +51,7 @@
         \vspace{4\baselineskip}
         {\large\textsc{Edição\\[.5em]Sérgio C. Baena}}
         \vfill
-        Coleção: Bíblia sem Versículos\\2024
+        Coleção: Bíblia sem Versículos\\ \vspace{2\baselineskip} \textbf{2026}
        \vfill
         {\em Baena Books}
          % \begin{figure}[h]
@@ -61,24 +63,24 @@
 
 \tableofcontents
 
-\input{isaias}
-\input{jeremias}
-\input{lamentacoes}
-\input{ezequiel}
-\input{daniel}
-\input{oseias}
-\input{joel}
-\input{amos}
-\input{obadias}
-\input{jonas}
-\input{miqueias}
-\input{naum}
-\input{habacuque}
-\input{sofonias}
-\input{ageu}
-\input{zacarias}
-\input{malaquias}
-\input{apocalipse}
+\include{isaias}
+\include{jeremias}
+\include{lamentacoes}
+\include{ezequiel}
+\include{daniel}
+\include{oseias}
+\include{joel}
+\include{amos}
+\include{obadias}
+\include{jonas}
+\include{miqueias}
+\include{naum}
+\include{habacuque}
+\include{sofonias}
+\include{ageu}
+\include{zacarias}
+\include{malaquias}
+\include{apocalipse}
 
 
 \end{document} 
